@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="re/Start Graduate | AWS">
+<rect x="8" y="8" width="304" height="304" rx="24" fill="#fff" stroke="#d9dee5" stroke-width="2"/>
+<path d="M160 42 L255 92 L255 208 L160 266 L65 208 L65 92 Z" fill="#e4eaf0" stroke="undefined" stroke-width="6"/>
+<path d="M160 58 L240 101 L240 199 L160 247 L80 199 L80 101 Z" fill="none" stroke="undefined" stroke-opacity=".7" stroke-width="2"/>
+<text x="160" y="104" text-anchor="middle" fill="undefined" font-size="20" font-family="Arial, sans-serif" font-weight="bold">#263545</text>
+<line x1="101" y1="120" x2="219" y2="120" stroke="undefined" stroke-width="2"/>
+<text x="160" y="153" text-anchor="middle" fill="#fff" font-size="22" font-family="Arial, sans-serif" font-weight="bold">re/Start</text>
+<text x="160" y="184" text-anchor="middle" fill="#fff" font-size="13" font-family="Arial, sans-serif">Graduate | AWS</text>
+<path d="M139 216 l14 12 29 -33" stroke="undefined" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
