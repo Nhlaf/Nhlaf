@@ -255,11 +255,11 @@ window.PORTFOLIO_DATA = {
       },
       {
         "id": "microsoft-azure-ai-fundamentals-ai-900-",
-        "name": "Microsoft Azure AI Fundamentals (AI-900)",
+        "name": "Microsoft Certified: Azure AI Fundamentals (AI-900)",
         "issuer": "Microsoft",
-        "logo": "images/microsoft-mark.svg",
+        "logo": "https://swiftanalytics.uk/images/training/fundamentals.webp",
         "color": "#0078D4",
-        "description": "Foundational AI concepts and Azure AI services.",
+        "description": "Microsoft certification earned May 29, 2026. Active and online verifiable.",
         "category": "AI",
         "url": "https://learn.microsoft.com/en-us/users/faithnhlamulokubayi-5144/credentials/certification/azure-ai-fundamentals?tab=credentials-tab",
         "linkType": "verification"
