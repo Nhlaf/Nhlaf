@@ -9,16 +9,20 @@ I'm an AI Engineering Intern with a **BSc in Mathematical Sciences**, majoring i
 - 🎯 **Career interests:** AI Engineering, Data Engineering, and Cloud Engineering.
 - 📍 **Based in:** South Africa.
 
-## 🚀 Featured projects
+## 🚀 Featured projects — problems worth solving
 
-| Project | What it demonstrates | Technologies |
+I build projects around real engineering challenges: **trustworthy data, reliable AI answers, less manual work and safer integrations**. Each repository explains the problem, my approach, technical design and what has actually been tested.
+
+| Project | Problem → What I built | Evidence / current status |
 | --- | --- | --- |
-| **[Intelligent Data Quality Pipeline](https://github.com/Nhlaf/Intelligent-Data-Quality-Pipeline)** | End-to-end data ingestion, validation, anomaly detection, AI reporting, REST APIs, testing, and AWS deployment | Python, Pandas, FastAPI, Docker, AWS |
-| **[DeepEval Evaluation Dashboard](https://github.com/Nhlaf/deepeval-evaluation-dashboard)** | Evaluation of LLM and RAG responses with measurable quality metrics | React, TypeScript, Express, FastAPI, DeepEval |
-| **[SA News Digest RAG](https://github.com/Nhlaf/sa-news-digest-rag)** | News ingestion, hybrid search, and source-grounded AI answers | TypeScript, React, MongoDB Atlas, RAG |
-| **[n8n AI Code Reviewer](https://github.com/Nhlaf/n8n-ai-code-reviewer)** | AI-assisted code review and automated feedback delivery | n8n, Groq, HTTP APIs |
-| **[Jira LangChain Tool-Calling Agent](https://github.com/Nhlaf/jira-langchain-tool-calling-agent)** | LLM tool selection and integration with Jira's API | Python, LangChain, Jira |
-| **[Jira MCP Server](https://github.com/Nhlaf/jira-mcp-server)** | Exposing Jira functionality through MCP tools and an assistant API | Python, MCP, FastAPI, Groq |
+| **[Intelligent Data Quality Pipeline](https://github.com/Nhlaf/Intelligent-Data-Quality-Pipeline)** | Unreliable customer and transaction data → automated ingestion, validation, anomaly detection, reporting and AI-assisted analysis. | **64 tests documented**, real Streamlit screenshots; Docker and AWS EC2 deployment detailed in the repo. |
+| **[DeepEval Evaluation Dashboard](https://github.com/Nhlaf/deepeval-evaluation-dashboard)** | Hard-to-measure LLM/RAG answer quality → evaluation workspace with React, Express, FastAPI and DeepEval. | Real UI/API screenshots and successful builds; model scoring still needs an end-to-end provider test. |
+| **[SA News Digest RAG](https://github.com/Nhlaf/sa-news-digest-rag)** | Time-consuming news discovery → publisher ingestion, MongoDB-backed retrieval and source-grounded digest design. | **19 tests passed**, successful builds and API health proxy; live news-to-digest flow not yet verified. |
+| **[n8n AI Code Reviewer](https://github.com/Nhlaf/n8n-ai-code-reviewer)** | Repetitive first-pass code review → n8n + Groq Java analysis and email-feedback workflow. | Workflow and review-email screenshots; fixed example URL is a known limitation. |
+| **[Jira LangChain Tool-Calling Agent](https://github.com/Nhlaf/jira-langchain-tool-calling-agent)** | Manual Jira issue workflows → Python CLI agent that selects between five Jira tools using LangChain. | Mocked Python tests and passing CI; live Jira execution remains to be demonstrated. |
+| **[Jira MCP Server](https://github.com/Nhlaf/jira-mcp-server)** | AI tools need structured access to Jira → five MCP tools, custom Groq agent loop and FastAPI interface. | Offline Jira-operation tests and syntax checks; live integration not yet verified. |
+
+**How to explore:** Start with the project README's **Problem → Solution → Evidence** summary, then open the architecture diagram, screenshots and tests. I distinguish working demos from planned or unverified integrations.
 
 ### More projects
 
