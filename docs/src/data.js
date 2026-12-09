@@ -261,8 +261,8 @@ window.PORTFOLIO_DATA = {
         "color": "#0078D4",
         "description": "Foundational AI concepts and Azure AI services.",
         "category": "AI",
-        "url": null,
-        "linkStatus": "Personal Microsoft Learn verification URL not supplied"
+        "url": "https://learn.microsoft.com/en-us/users/faithnhlamulokubayi-5144",
+        "linkType": "profile"
       },
       {
         "id": "microsoft-ai-skills-fest-2026",
