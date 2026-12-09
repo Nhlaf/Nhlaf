@@ -11,9 +11,9 @@ I'm an AI Engineering Intern with a **BSc in Mathematical Sciences**, majoring i
 
 ## 🌐 Portfolio website
 
-**[Explore the portfolio website source](https://github.com/Nhlaf/Nhlaf/tree/main/docs)** — A recruiter-focused, mobile-friendly site featuring real project case studies, screenshots, practical skills and verifiable credentials.
+**[My original portfolio website — source](https://github.com/Nhlaf/Nhlaf/tree/main/docs)** · **[Website setup and preview](https://github.com/Nhlaf/Nhlaf/blob/main/docs/README.md)**
 
-The website's deployment workflow is committed. To activate it, open [Pages settings](https://github.com/Nhlaf/Nhlaf/settings/pages) and choose **Build and deployment → Source → GitHub Actions**. The workflow will then publish the `docs/` website. This does not change the GitHub profile README.
+My revised portfolio brings together my AI, data and cloud projects, my role in collaborative projects, certifications, and links to the underlying GitHub repositories. It keeps my original website design and is ready for optional GitHub Pages publishing; **a live site URL is not yet confirmed**.
 
 ## 🚀 Featured projects — problems worth solving
 
