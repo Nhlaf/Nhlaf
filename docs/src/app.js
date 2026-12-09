@@ -646,7 +646,7 @@ async function loadCertifications() {
     const catClass = categoryClass(cert.category);
     const certUrl  = cert.url || "#";
     const isLinked = !!cert.url;
-    const linkLabel = cert.linkType === "verification" ? "Verify my certificate" : cert.linkType === "profile" ? "View Microsoft Learn profile" : "View issuer badge details";
+    const linkLabel = cert.linkType === "verification" ? "View my certificate" : cert.linkType === "profile" ? "View Microsoft Learn profile" : "View issuer badge details";
 
     return `
       <div
