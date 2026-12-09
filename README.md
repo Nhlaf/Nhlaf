@@ -9,6 +9,12 @@ I'm an AI Engineering Intern with a **BSc in Mathematical Sciences**, majoring i
 - 🎯 **Career interests:** AI Engineering, Data Engineering, and Cloud Engineering.
 - 📍 **Based in:** South Africa.
 
+## 🌐 Portfolio website
+
+**[Explore the portfolio website source](https://github.com/Nhlaf/Nhlaf/tree/main/docs)** — A recruiter-focused, mobile-friendly site featuring real project case studies, screenshots, practical skills and verifiable credentials.
+
+The website is ready for GitHub Pages. To publish it, open [Pages settings](https://github.com/Nhlaf/Nhlaf/settings/pages) and select **Deploy from a branch → main → /docs**. This does not change the GitHub profile README.
+
 ## 🚀 Featured projects — problems worth solving
 
 I build projects around real engineering challenges: **trustworthy data, reliable AI answers, less manual work and safer integrations**. Each repository explains the problem, my approach, technical design and what has actually been tested.
