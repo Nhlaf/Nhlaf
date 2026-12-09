@@ -646,12 +646,13 @@ async function loadCertifications() {
     const catClass = categoryClass(cert.category);
     const certUrl  = cert.url || "#";
     const isLinked = !!cert.url;
+    const linkLabel = cert.linkType === "verification" ? "Verify my certificate" : "View issuer badge details";
 
     return `
       <div
         class="cert-card reveal ${isLinked ? "cert-card--linked" : ""}"
         style="--cert-color:${escapeHtml(cert.color || "#6366f1")}"
-        ${isLinked ? `data-cert-url="${escapeHtml(certUrl)}" role="button" tabindex="0" aria-label="View ${escapeHtml(cert.name)} credential"` : ""}
+        ${isLinked ? `data-cert-url="${escapeHtml(certUrl)}" role="button" tabindex="0" aria-label="${escapeHtml(linkLabel)}: ${escapeHtml(cert.name)}"` : ""}
       >
         <!-- Top accent bar -->
         <div class="cert-top-bar"></div>
@@ -670,7 +671,7 @@ async function loadCertifications() {
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
                   <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
                 </svg>
-                View credential
+                ${escapeHtml(linkLabel)}
               </span>` : ""}
             </div>
             <p class="cert-name">${escapeHtml(cert.name)}</p>
@@ -686,9 +687,9 @@ async function loadCertifications() {
               <circle cx="12" cy="12" r="10"/>
               <path d="M12 8v4l3 3"/>
             </svg>
-            View credential details
+            ${escapeHtml(linkLabel)}
           </span>
-        </div>` : ""}
+        </div>` : `<div class="cert-footer"><span class="cert-view-badge">${escapeHtml(cert.linkStatus || "Individual verification link not yet available")}</span></div>`}
       </div>
     `;
   }).join("");
