@@ -63,20 +63,16 @@ _These links point to the original organisation repositories; no organisation-ow
 
 ## 🏅 Digital badges
 
-Six badges shown in my [public Credly profile](https://www.credly.com/users/faith-kubayi.abe59111):
+Here are six of my earned credentials. These are **illustrated badge cards** based on the titles in my Credly wallet, not the official issuer badge artwork. You can view the authentic badge images and verify credentials on [my Credly profile](https://www.credly.com/users/faith-kubayi.abe59111).
 
-| Microsoft | AWS | IBM SkillsBuild |
-| --- | --- | --- |
-| **AI Skills Fest 2026** | **AWS Certified Cloud Practitioner** | **Data Fundamentals** |
-| Issued June 19, 2026 | Valid until December 6, 2028 | Issued January 13, 2026 |
-|  | **AWS Cloud Quest: Cloud Practitioner** |  |
-|  | Issued December 24, 2025 |  |
-|  | **AWS Cloud Quest: Generative AI Practitioner** |  |
-|  | Issued March 13, 2026 |  |
-|  | **AWS re/Start Graduate** |  |
-|  | Issued February 28, 2023 |  |
-
-[**View badge artwork and credentials on Credly**](https://www.credly.com/users/faith-kubayi.abe59111)
+| | | |
+|:---:|:---:|:---:|
+| [![AI Skills Fest 2026](assets/badges/ai-skills-fest-2026.svg)](https://www.credly.com/users/faith-kubayi.abe59111) | [![AWS Certified Cloud Practitioner](assets/badges/aws-certified-cloud-practitioner.svg)](https://www.credly.com/users/faith-kubayi.abe59111) | [![AWS Cloud Quest Cloud Practitioner](assets/badges/aws-cloud-quest-practitioner.svg)](https://www.credly.com/users/faith-kubayi.abe59111) |
+| **AI Skills Fest 2026** | **AWS Certified Cloud Practitioner** | **AWS Cloud Quest: Cloud Practitioner** |
+| Microsoft · Jun 2026 | AWS · Expires Dec 2028 | AWS · Dec 2025 |
+| [![AWS Cloud Quest Generative AI Practitioner](assets/badges/aws-cloud-quest-generative-ai.svg)](https://www.credly.com/users/faith-kubayi.abe59111) | [![AWS re/Start Graduate](assets/badges/aws-restart-graduate.svg)](https://www.credly.com/users/faith-kubayi.abe59111) | [![IBM Data Fundamentals](assets/badges/ibm-data-fundamentals.svg)](https://www.credly.com/users/faith-kubayi.abe59111) |
+| **AWS Cloud Quest: Generative AI Practitioner** | **AWS re/Start Graduate** | **Data Fundamentals** |
+| AWS · Mar 2026 | AWS · Feb 2023 | IBM SkillsBuild · Jan 2026 |
 
 ## 🔗 Connect
 
