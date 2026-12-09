@@ -1,43 +1,36 @@
-# Portfolio website (GitHub Pages-ready)
+# Personal portfolio website — revised original design
 
-This directory contains the **static public portfolio** of Faith Nhlamulo Kubayi. It was rebuilt from the user's uploaded `PORTFOLIO_FAITH.zip` to improve factual accuracy and deployability.
+This folder contains the **revised version of my original portfolio website**, based on my supplied `PORTFOLIO_FAITH.zip`. The site's original layout, animations, navigation, project filters, detail dialogs, and profile photo are preserved. Project details and credentials have been reviewed to reflect my current work.
 
-## Why a static version?
+## Explore the code
 
-The original HTML/JavaScript application tried to load every project from a FastAPI backend at `http://localhost:8000`. GitHub Pages cannot host a Python/FastAPI process, so that design would show empty project sections when published. The new site uses static HTML and links to real repositories; it requires no API keys or backend.
+- `index.html`: page structure, navigation, and contact/CV links
+- `src/style.css`: original visual design and responsive styling
+- `src/app.js`: project filtering, modals, animations, and rendering
+- `src/data.js`: professional summary, eight projects (six personal and two collaborative), experience, skills, and nine certifications/training credentials
+- `images/faith-photo.svg`: compressed image of the original profile photograph
 
-## What changed?
+The site uses static JavaScript data, so it **does not need a FastAPI server**. Project links point to real repositories and differentiate documented tests/screenshots from unverified service integrations.
 
-- Removed unsupported claims of deployed SageMaker endpoints, Bedrock integrations, an AWS data lake and measured business impact that could not be verified from the available portfolio repositories.
-- Replaced the outdated GitHub account URLs with actual `https://github.com/Nhlaf` repository links.
-- Added problem → solution → evidence descriptions for six personal projects, plus two clearly labelled organisation-owned collaborative repositories.
-- Added real screenshots from relevant GitHub repositories and the issuer-hosted Credly artwork.
-- Retained education, previous BI internship and AI internship experience without overstating dates or responsibilities.
-- Removed public phone-number display, submission storage and automatic CV publication to reduce personal information exposure.
-- Avoided `localhost` dependencies and contact forms that cannot submit on GitHub Pages.
-- Made the mobile navigation responsive and keyboard accessible, including reduced-motion support.
+## How to preview
 
-## Publish on GitHub Pages
-
-The source lives in the special GitHub profile repository **Nhlaf/Nhlaf** under `docs/`.
-
-1. Open [repository settings](https://github.com/Nhlaf/Nhlaf/settings/pages).
-2. Under **Build and deployment**, choose **GitHub Actions** as the source (not Deploy from a branch).
-3. Open [the portfolio deployment workflow](https://github.com/Nhlaf/Nhlaf/actions/workflows/deploy-portfolio.yml) and select **Run workflow → main → Run workflow**.
-4. The workflow publishes the `docs/` folder. The expected site address is `https://nhlaf.github.io/Nhlaf/`; confirm the deployment has succeeded before sharing it.
-
-This configuration does not replace your GitHub profile README.
-
-## Preview locally
+Open `index.html` in your browser, or start a local static server from the repository's `docs/` folder:
 
 ```bash
 python -m http.server 8000 --directory docs
 ```
 
-Open `http://localhost:8000`. The page has no dependencies on a server API (but issuer images and Google Fonts use public HTTPS URLs).
+Then visit `http://localhost:8000/`.
 
-## Factual accuracy and ongoing maintenance
+## Optional: publish with GitHub Pages
 
-Project details are based on the user's public portfolio repositories and prior documented checks **as of December 2026**. They are not claims of a live production service. Some projects show UI screenshots/build checks without completed end-to-end integrations; this is stated in each description. Update the text whenever a project moves from prototype to a verified working demo.
+In the repository's [GitHub Pages settings](https://github.com/Nhlaf/Nhlaf/settings/pages), choose **Deploy from a branch**, select **main** and **/docs**, and save. Once GitHub reports a successful Pages deployment, share its actual URL (usually `https://nhlaf.github.io/Nhlaf/`) on your CV and LinkedIn.
 
-This repo contains a public portfolio presentation, not a collection of company-owned source files. Collaborative projects are linked only.
+The previous experimental GitHub Pages workflow was removed. GitHub Pages has **not been confirmed enabled/live**, and this repository's profile README remains independent.
+
+## Maintenance
+
+- Edit career information, repositories and credential links in `src/data.js`.
+- Replace the **CV available on request** link with your current CV only when you are ready to publish it.
+- Update testing status when a project has been verified end-to-end.
+- Do not commit API keys, private employer code or confidential records.
