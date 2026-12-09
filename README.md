@@ -61,6 +61,10 @@ _These links point to the original organisation repositories; no organisation-ow
 - **Future AWS AI Programmer Nanodegree** — Udacity & AWS
 - **AWS AI/ML Scholars Programme** — Udacity & AWS
 
+## 🏅 Verified digital badges
+
+**[View my digital badges on Credly](https://www.credly.com/users/faith-kubayi.abe59111)** — Explore the badges and credentials shared on my public Credly profile, including issuer details and individual verification pages.
+
 ## 🔗 Connect
 
 Explore my work here on **[GitHub](https://github.com/Nhlaf)**. Each repository includes project-specific documentation, implementation details, and setup instructions.
