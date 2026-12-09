@@ -63,16 +63,44 @@ _These links point to the original organisation repositories; no organisation-ow
 
 ## 🏅 Digital badges
 
-Here are six of my earned credentials. These are **illustrated badge cards** based on the titles in my Credly wallet, not the official issuer badge artwork. You can view the authentic badge images and verify credentials on [my Credly profile](https://www.credly.com/users/faith-kubayi.abe59111).
+Official badge artwork from the issuing organizations on Credly. Click a badge to view its issuing organization's badge details; [my Credly profile](https://www.credly.com/users/faith-kubayi.abe59111) shows my earned credentials.
 
-| | | |
-|:---:|:---:|:---:|
-| [![AI Skills Fest 2026](assets/badges/ai-skills-fest-2026.svg)](https://www.credly.com/users/faith-kubayi.abe59111) | [![AWS Certified Cloud Practitioner](assets/badges/aws-certified-cloud-practitioner.svg)](https://www.credly.com/users/faith-kubayi.abe59111) | [![AWS Cloud Quest Cloud Practitioner](assets/badges/aws-cloud-quest-practitioner.svg)](https://www.credly.com/users/faith-kubayi.abe59111) |
-| **AI Skills Fest 2026** | **AWS Certified Cloud Practitioner** | **AWS Cloud Quest: Cloud Practitioner** |
-| Microsoft · Jun 2026 | AWS · Expires Dec 2028 | AWS · Dec 2025 |
-| [![AWS Cloud Quest Generative AI Practitioner](assets/badges/aws-cloud-quest-generative-ai.svg)](https://www.credly.com/users/faith-kubayi.abe59111) | [![AWS re/Start Graduate](assets/badges/aws-restart-graduate.svg)](https://www.credly.com/users/faith-kubayi.abe59111) | [![IBM Data Fundamentals](assets/badges/ibm-data-fundamentals.svg)](https://www.credly.com/users/faith-kubayi.abe59111) |
-| **AWS Cloud Quest: Generative AI Practitioner** | **AWS re/Start Graduate** | **Data Fundamentals** |
-| AWS · Mar 2026 | AWS · Feb 2023 | IBM SkillsBuild · Jan 2026 |
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://www.credly.com/org/microsoft-certification/badge/ai-skills-fest-2026"><img src="https://images.credly.com/images/082c8d0c-5232-4597-b6c4-6bebcc4f3046/blob" alt="AI Skills Fest 2026 badge" width="135" /></a><br />
+      <b>AI Skills Fest 2026</b><br />
+      <sub>Microsoft</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-cloud-practitioner"><img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner badge" width="135" /></a><br />
+      <b>AWS Certified Cloud Practitioner</b><br />
+      <sub>AWS</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.credly.com/org/amazon-web-services/badge/aws-cloud-quest-cloud-practitioner-training-badge"><img src="https://images.credly.com/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob" alt="AWS Cloud Quest: Cloud Practitioner badge" width="135" /></a><br />
+      <b>AWS Cloud Quest: Cloud Practitioner</b><br />
+      <sub>AWS</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://www.credly.com/org/amazon-web-services/badge/aws-cloud-quest-generative-ai-practitioner-training"><img src="https://images.credly.com/images/15fa08e6-ca73-4fa3-94ed-c36f7f157313/blob" alt="AWS Cloud Quest: Generative AI Practitioner badge" width="135" /></a><br />
+      <b>AWS Cloud Quest: Generative AI Practitioner</b><br />
+      <sub>AWS</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.credly.com/org/amazon-web-services/badge/aws-re-start-graduate"><img src="https://images.credly.com/images/44e2c252-5d19-4574-9646-005f7225bf53/image.png" alt="AWS re/Start Graduate badge" width="135" /></a><br />
+      <b>AWS re/Start Graduate</b><br />
+      <sub>AWS</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.credly.com/org/ibm-skillsbuild/badge/data-fundamentals"><img src="https://images.credly.com/images/edaf0f19-2df0-4759-8871-7b1b44687f53/image.png" alt="Data Fundamentals badge" width="135" /></a><br />
+      <b>Data Fundamentals</b><br />
+      <sub>IBM SkillsBuild</sub>
+    </td>
+  </tr>
+</table>
 
 ## 🔗 Connect
 
