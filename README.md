@@ -11,9 +11,9 @@ I'm an AI Engineering Intern with a **BSc in Mathematical Sciences**, majoring i
 
 ## 🌐 Portfolio website
 
-**[My original portfolio website — source](https://github.com/Nhlaf/Nhlaf/tree/main/docs)** · **[Website setup and preview](https://github.com/Nhlaf/Nhlaf/blob/main/docs/README.md)**
+**[View my portfolio website](https://nhlaf.github.io/Nhlaf/)** · **[Website source](https://github.com/Nhlaf/Nhlaf/tree/main/docs)**
 
-My revised portfolio brings together my AI, data and cloud projects, my role in collaborative projects, certifications, and links to the underlying GitHub repositories. It keeps my original website design and is ready for optional GitHub Pages publishing; **a live site URL is not yet confirmed**.
+My portfolio brings together my AI, data and cloud projects, my contributions to collaborative work, certifications and links to the underlying repositories. The original design is published through GitHub Pages; its latest deployment workflow completed successfully.
 
 ## 🚀 Featured projects — problems worth solving
 
@@ -67,9 +67,9 @@ _These links point to the original organisation repositories; no organisation-ow
 
 - **BSc Mathematical Sciences** — Computer Science & Statistics
 - **AWS Certified Cloud Practitioner**
-- **Microsoft Azure AI Fundamentals (AI-900)**
-- **Future AWS AI Programmer Nanodegree** — Udacity & AWS
-- **AWS AI/ML Scholars Programme** — Udacity & AWS
+- **[Microsoft Certified: Azure AI Fundamentals (AI-900)](https://learn.microsoft.com/en-us/users/faithnhlamulokubayi-5144/credentials/certification/azure-ai-fundamentals?tab=credentials-tab)**
+- **[Future AWS AI Programmer Nanodegree](https://www.udacity.com/certificate/e/c5c7fef6-900d-11f1-a6d0-abfd1ed176c2)** — Udacity & AWS
+- **[AWS AI Practitioner Challenge](https://www.udacity.com/certificate/e/8597eeea-2861-11f1-a043-af422400a6cb)** — Udacity & AWS
 
 ## 🏅 Digital badges
 
