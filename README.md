@@ -26,6 +26,10 @@ I'm an AI Engineering Intern with a **BSc in Mathematical Sciences**, majoring i
 - **[Resume RAG](https://github.com/Nhlaf/resume-rag)** — Resume ingestion and hybrid candidate search.
 - **[Customer Segmentation with K-Means](https://github.com/Nhlaf/kmeans-customer-segmentation)** — Exploratory analysis, clustering, and insights.
 
+## 🧩 Independent enterprise workflow showcase
+
+**[Enterprise AI Workflow Showcase](https://github.com/Nhlaf/enterprise-ai-workflow-showcase)** — My separate, original demonstration of support-ticket routing and permission-aware document retrieval, with fictional data, a runnable Python CLI, unit tests and a project case study. It draws on general concepts learned from collaborative work without copying organisation code.
+
 ## 🤝 Collaborative organisation projects
 
 I have also participated in team-based AI engineering work. These are **collaborative repositories owned by their respective organisations**, not solo projects.
