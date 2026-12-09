@@ -61,9 +61,22 @@ _These links point to the original organisation repositories; no organisation-ow
 - **Future AWS AI Programmer Nanodegree** — Udacity & AWS
 - **AWS AI/ML Scholars Programme** — Udacity & AWS
 
-## 🏅 Verified digital badges
+## 🏅 Digital badges
 
-**[View my digital badges on Credly](https://www.credly.com/users/faith-kubayi.abe59111)** — Explore the badges and credentials shared on my public Credly profile, including issuer details and individual verification pages.
+Six badges shown in my [public Credly profile](https://www.credly.com/users/faith-kubayi.abe59111):
+
+| Microsoft | AWS | IBM SkillsBuild |
+| --- | --- | --- |
+| **AI Skills Fest 2026** | **AWS Certified Cloud Practitioner** | **Data Fundamentals** |
+| Issued June 19, 2026 | Valid until December 6, 2028 | Issued January 13, 2026 |
+|  | **AWS Cloud Quest: Cloud Practitioner** |  |
+|  | Issued December 24, 2025 |  |
+|  | **AWS Cloud Quest: Generative AI Practitioner** |  |
+|  | Issued March 13, 2026 |  |
+|  | **AWS re/Start Graduate** |  |
+|  | Issued February 28, 2023 |  |
+
+[**View badge artwork and credentials on Credly**](https://www.credly.com/users/faith-kubayi.abe59111)
 
 ## 🔗 Connect
 
