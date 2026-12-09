@@ -22,9 +22,9 @@ The original HTML/JavaScript application tried to load every project from a Fast
 The source lives in the special GitHub profile repository **Nhlaf/Nhlaf** under `docs/`.
 
 1. Open [repository settings](https://github.com/Nhlaf/Nhlaf/settings/pages).
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Choose **main** and **/docs**, then **Save**.
-4. GitHub Pages will show the published URL and deployment status on that settings page. The expected address is `https://nhlaf.github.io/Nhlaf/`; verify it in GitHub settings rather than assuming it is immediately live.
+2. Under **Build and deployment**, choose **GitHub Actions** as the source (not Deploy from a branch).
+3. Open [the portfolio deployment workflow](https://github.com/Nhlaf/Nhlaf/actions/workflows/deploy-portfolio.yml) and select **Run workflow → main → Run workflow**.
+4. The workflow publishes the `docs/` folder. The expected site address is `https://nhlaf.github.io/Nhlaf/`; confirm the deployment has succeeded before sharing it.
 
 This configuration does not replace your GitHub profile README.
 
