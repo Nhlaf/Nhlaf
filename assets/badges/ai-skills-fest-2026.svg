@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="AI Skills Fest 2026">
+<rect x="8" y="8" width="304" height="304" rx="24" fill="#fff" stroke="#d9dee5" stroke-width="2"/>
+<path d="M160 42 L255 92 L255 208 L160 266 L65 208 L65 92 Z" fill="#087f8c" stroke="#d5f4e8" stroke-width="6"/>
+<path d="M160 58 L240 101 L240 199 L160 247 L80 199 L80 101 Z" fill="none" stroke="#d5f4e8" stroke-opacity=".7" stroke-width="2"/>
+<text x="160" y="104" text-anchor="middle" fill="#d5f4e8" font-size="20" font-family="Arial, sans-serif" font-weight="bold">Microsoft</text>
+<line x1="101" y1="120" x2="219" y2="120" stroke="#d5f4e8" stroke-width="2"/>
+<text x="160" y="153" text-anchor="middle" fill="#fff" font-size="22" font-family="Arial, sans-serif" font-weight="bold">AI Skills Fest</text>
+<text x="160" y="184" text-anchor="middle" fill="#fff" font-size="13" font-family="Arial, sans-serif">2026</text>
+<path d="M139 216 l14 12 29 -33" stroke="#d5f4e8" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
