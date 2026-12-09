@@ -261,8 +261,8 @@ window.PORTFOLIO_DATA = {
         "color": "#0078D4",
         "description": "Foundational AI concepts and Azure AI services.",
         "category": "AI",
-        "url": "https://learn.microsoft.com/en-us/users/faithnhlamulokubayi-5144",
-        "linkType": "profile"
+        "url": "https://learn.microsoft.com/api/credentials/share/en-us/FaithNhlamuloKubayi-5144/A2E4FDA94AEF6715?sharingId=2AFF74EB0069BFA9",
+        "linkType": "verification"
       },
       {
         "id": "microsoft-ai-skills-fest-2026",
