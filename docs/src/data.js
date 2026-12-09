@@ -257,11 +257,12 @@ window.PORTFOLIO_DATA = {
         "id": "microsoft-azure-ai-fundamentals-ai-900-",
         "name": "Microsoft Azure AI Fundamentals (AI-900)",
         "issuer": "Microsoft",
-        "logo": "",
+        "logo": "images/microsoft-mark.svg",
         "color": "#0078D4",
         "description": "Foundational AI concepts and Azure AI services.",
         "category": "AI",
-        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/"
+        "url": null,
+        "linkStatus": "Personal Microsoft Learn verification URL not supplied"
       },
       {
         "id": "microsoft-ai-skills-fest-2026",
@@ -287,21 +288,23 @@ window.PORTFOLIO_DATA = {
         "id": "future-aws-ai-programmer-nanodegree",
         "name": "Future AWS AI Programmer Nanodegree",
         "issuer": "Udacity & AWS",
-        "logo": "",
+        "logo": "images/udacity-provider.svg",
         "color": "#FF9900",
         "description": "Completed hands-on programming and AI projects.",
         "category": "AI",
-        "url": null
+        "url": "https://www.udacity.com/certificate/e/c5c7fef6-900d-11f1-a6d0-abfd1ed176c2",
+        "linkType": "verification"
       },
       {
         "id": "aws-ai-ml-scholars-programme",
-        "name": "AWS AI/ML Scholars Programme",
+        "name": "AWS AI Practitioner Challenge",
         "issuer": "Udacity & AWS",
-        "logo": "",
+        "logo": "images/udacity-provider.svg",
         "color": "#FF9900",
-        "description": "Completed structured AI and machine-learning learning.",
+        "description": "Verified Udacity course completion, awarded June 13, 2026, as part of AWS AI learning.",
         "category": "AI",
-        "url": null
+        "url": "https://www.udacity.com/certificate/e/8597eeea-2861-11f1-a043-af422400a6cb",
+        "linkType": "verification"
       }
     ]
   },
